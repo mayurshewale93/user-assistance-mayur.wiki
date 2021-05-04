@@ -1,6 +1,6 @@
 # Table of Contents
-[Title](https://github.com/mayurshewale93/user-assistance-mayur/wiki/Mayur's-portfolio-of-Document-Sample#title-of-my-document)
-
+1. [Title](https://github.com/mayurshewale93/user-assistance-mayur/wiki/Mayur's-portfolio-of-Document-Sample#title-of-my-document)
+2. [Sub-title](https://github.com/mayurshewale93/user-assistance-mayur/wiki/Mayur's-portfolio-of-Document-Sample#sub-title)
 # Title of my document
 ## Sub-Title
 Here is my documentation.
