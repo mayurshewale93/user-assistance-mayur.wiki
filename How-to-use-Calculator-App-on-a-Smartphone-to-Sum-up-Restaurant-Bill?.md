@@ -1,5 +1,5 @@
 # Table of Contents
-1. [What the calculator app used for?](https://github.com/mayurshewale93/user-assistance-mayur/wiki/How-to-use-Calculator-App-on-a-Smartphone-to-Sum-up-Restaurant-Bill%3F/_edit#what-the-calculator-app-used-for)
+1. [The purpose of calculator app](https://github.com/mayurshewale93/user-assistance-mayur/wiki/How-to-use-Calculator-App-on-a-Smartphone-to-Sum-up-Restaurant-Bill%3F#what-the-calculator-app-used-for)
 2. [How to sum up restaurant bill on calculator?](https://github.com/mayurshewale93/user-assistance-mayur/wiki/How-to-use-Calculator-App-on-a-Smartphone-to-Sum-up-Restaurant-Bill%3F/_edit#how-to-use-a-calculator-app-to-sum-up-a-restaurant-bill-for-1-coffee-and-2-sandwich)
 ## What the calculator app used for?
 The calculator app on a smartphone is used to do numerical calculations like addition, subtraction, division, and multiplication.
