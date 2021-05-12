@@ -6,7 +6,7 @@ The calculator app on a smartphone is used to do numerical calculations like add
 
 ## How to use a calculator app to sum up a restaurant bill for $1 Coffee and $2 Sandwich?
 1. Unlock your smartphone and open the Calculator app.
-2. The main screen of the Calculator app will look like this:
+2. The main screen of the Calculator app looks like this:
 
    ![Calculator Main Screen](https://github.com/mayurshewale93/user-assistance-mayur/blob/main/Calculator_1.PNG)
 3. To erase the existing calculations, select Clear Button.
