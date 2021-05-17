@@ -1,10 +1,15 @@
 # Table of Contents
+1. 
 1. [The purpose of calculator app](https://github.com/mayurshewale93/user-assistance-mayur/wiki/How-to-use-Calculator-App-on-a-Smartphone-to-Sum-up-Restaurant-Bill%3F#what-the-calculator-app-used-for)
-2. [How to sum up restaurant bill on calculator?](https://github.com/mayurshewale93/user-assistance-mayur/wiki/How-to-use-Calculator-App-on-a-Smartphone-to-Sum-up-Restaurant-Bill%3F#how-to-use-a-calculator-app-to-sum-up-a-restaurant-bill-for-1-coffee-and-2-sandwich)
-## What the calculator app used for?
+2. [How to sum up restaurant bill on the calculator?](https://github.com/mayurshewale93/user-assistance-mayur/wiki/How-to-use-Calculator-App-on-a-Smartphone-to-Sum-up-Restaurant-Bill%3F#how-to-use-a-calculator-app-to-sum-up-a-restaurant-bill-for-1-coffee-and-2-sandwich)
+### Summary
+Here is the step-by-step guide to using the calculator app to sum up a restaurant bill.
+### What the calculator app used for?
 The calculator app on a smartphone is used to do numerical calculations like addition, subtraction, division, and multiplication.
+### Prerequisites
+Make sure you have the Calculator app installed on the smartphone.
 
-## How to use a calculator app to sum up a restaurant bill for $1 Coffee and $2 Sandwich?
+### How to use a calculator app to sum up a restaurant bill for $1 Coffee and $2 Sandwich?
 1. Unlock your smartphone and open the Calculator app.
 2. The main screen of the Calculator app looks like this:
 
