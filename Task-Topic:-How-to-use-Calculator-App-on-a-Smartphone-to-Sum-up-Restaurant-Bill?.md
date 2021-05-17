@@ -1,7 +1,8 @@
 # Table of Contents
-1. 
-1. [The purpose of calculator app](https://github.com/mayurshewale93/user-assistance-mayur/wiki/How-to-use-Calculator-App-on-a-Smartphone-to-Sum-up-Restaurant-Bill%3F#what-the-calculator-app-used-for)
-2. [How to sum up restaurant bill on the calculator?](https://github.com/mayurshewale93/user-assistance-mayur/wiki/How-to-use-Calculator-App-on-a-Smartphone-to-Sum-up-Restaurant-Bill%3F#how-to-use-a-calculator-app-to-sum-up-a-restaurant-bill-for-1-coffee-and-2-sandwich)
+1. https://github.com/mayurshewale93/user-assistance-mayur/wiki/Task-Topic%3A-How-to-use-Calculator-App-on-a-Smartphone-to-Sum-up-Restaurant-Bill%3F/_edit#summary
+2. https://github.com/mayurshewale93/user-assistance-mayur/wiki/Task-Topic%3A-How-to-use-Calculator-App-on-a-Smartphone-to-Sum-up-Restaurant-Bill%3F/_edit#prerequisites
+3. [The purpose of calculator app](https://github.com/mayurshewale93/user-assistance-mayur/wiki/How-to-use-Calculator-App-on-a-Smartphone-to-Sum-up-Restaurant-Bill%3F#what-the-calculator-app-used-for)
+4. [How to sum up restaurant bill on the calculator?](https://github.com/mayurshewale93/user-assistance-mayur/wiki/How-to-use-Calculator-App-on-a-Smartphone-to-Sum-up-Restaurant-Bill%3F#how-to-use-a-calculator-app-to-sum-up-a-restaurant-bill-for-1-coffee-and-2-sandwich)
 ### Summary
 Here is the step-by-step guide to using the calculator app to sum up a restaurant bill.
 ### What the calculator app used for?
