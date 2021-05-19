@@ -23,6 +23,8 @@ Structured writing is intended to solve particular customer problems. The struct
 * Classification
 Structured writing is writing in XML Format/XML Stylesheet. DITA uses a set of XML templates to write in a structured format.
 
+## Why structured writing is important?
+While documenting a complex product, the technical writer needs to update a large amount of documentation. In such a case, the technical writer need not want to invest time in formatting the document every now and then. To eliminate the time invested on constant formatting and reviewing the document, structured writing is important.
 ### DITA Maps
 In DITA, we define DITA Topics, which are then assembled into DITA Maps to represent the final deliverable to the end user.
 
