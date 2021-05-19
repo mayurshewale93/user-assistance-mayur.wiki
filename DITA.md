@@ -6,5 +6,6 @@ It is an XML data model. You can use it for authoring and publishing purposes. U
 OASIS Darwin Information Typing Architecture (DITA) Technical Committee.
 
 ## DITA Specification
+Can be used as a reference.
 3 Parts of DITA Specification
 [All inclusive Edition v1.3](http://docs.oasis-open.org/dita/dita/v1.3/dita-v1.3-part3-all-inclusive.html)
